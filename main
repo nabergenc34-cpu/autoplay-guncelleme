@@ -1,8 +1,8 @@
 {
-  "surum": 40202,
-  "ad": "4.2.2",
-  "baslik": "Oley, yeni güncelleme var! 🎉",
-  "yenilikler": ["İlk sürüm"],
-  "zorunlu": false,
-  "duyuru": ""
+  "version": 40202,
+  "name": "4.2.2",
+  "title": "Oley, yeni güncelleme var! 🎉",
+  "changes": ["İlk sürüm"],
+  "required": false,
+  "message": ""
 }
