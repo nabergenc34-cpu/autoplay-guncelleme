@@ -1,13 +1,8 @@
 {
-  "version": 40206,
-  "name": "4.2.4",
-  "title": "Oley, yeni güncelleme var! 🎉",
-  "changes": [
-    "Yepyeni logo",
-    "Canlı TV dokununca büyüyor",
-    "Ana sayfada sürekli canlı yayın",
-    "Daha hızlı açılış"
-  ],
+  "version": 40203,
+  "name": "4.2.2",
+  "title": "",
+  "changes": [],
   "required": false,
-  "message": ""
+  "message": "Yeni yılınız kutlu olsun! 🎄 Kazasız, keyifli yolculuklar dileriz."
 }
