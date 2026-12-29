@@ -1,8 +1,8 @@
 {
-  "version": 40202,
-  "name": "4.2.2",
+  "version": 40204,
+  "name": "4.2.3",
   "title": "Oley, yeni güncelleme var! 🎉",
-  "changes": ["İlk sürüm"],
+  "changes": ["Eksikler giderildi", "Daha hızlı ve daha güzel"],
   "required": false,
   "message": ""
 }
