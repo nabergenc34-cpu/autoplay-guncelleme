@@ -1,8 +1,13 @@
 {
-  "version": 40204,
-  "name": "4.2.3",
-  "title": "EKREM USTAmMMMMM",
-  "changes": ["Eksikler giderildi", "Daha hızlı ve daha güzel"],
+  "version": 40206,
+  "name": "4.2.4",
+  "title": "Oley, yeni güncelleme var! 🎉",
+  "changes": [
+    "Yepyeni logo",
+    "Canlı TV dokununca büyüyor",
+    "Ana sayfada sürekli canlı yayın",
+    "Daha hızlı açılış"
+  ],
   "required": false,
   "message": ""
 }
